@@ -9,11 +9,22 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Images\alsotorony.png" />
     <None Remove="Images\bird.png" />
+    <None Remove="Images\felsotorony.png" />
+    <None Remove="Images\Netanjahu.png" />
+    <None Remove="Images\Orban.png" />
+    <None Remove="Images\sunny.png" />
+    <None Remove="Images\telaviv.png" />
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Images\alsotorony.png" />
     <Resource Include="Images\bird.png" />
+    <Resource Include="Images\felsotorony.png" />
+    <Resource Include="Images\Netanjahu.png" />
+    <Resource Include="Images\Orban.png" />
+    <Resource Include="Images\telaviv.png" />
   </ItemGroup>
 
 </Project>
