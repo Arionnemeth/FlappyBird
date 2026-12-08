@@ -162,7 +162,7 @@ namespace FlappyBird
 
         public void MovePipes()
         {
-            double speed = 7;
+            double speed = 7 + (score / 5) * 0.5;
 
             pipeTimer++;
 
@@ -212,10 +212,7 @@ namespace FlappyBird
             {
                 Death();
             }
-            if(score % 2 == 0 && score != 0)
-            {
-                speed += 1;
-            }
+
         }
 
         public void ClearPipes()
