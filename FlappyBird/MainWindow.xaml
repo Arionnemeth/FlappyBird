@@ -21,14 +21,14 @@
                     </LinearGradientBrush>
                 </ListBox.Background>
             </ListBox>
-            <TextBlock x:Name="ScoreText" Text="Score: 0" FontSize="16" Canvas.Left="10" Canvas.Top="70"/>
+            <TextBlock x:Name="ScoreText" Text="Score: 0" FontSize="16" Canvas.Left="10" Canvas.Top="70" FontFamily="Algerian" Foreground="Black"/>
             <Image x:Name="Bird"
        Source="C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\bird.png"
        Width="30" Height="30"
        Canvas.Left="100" Canvas.Top="200"
        Stretch="Uniform"/>
             <Rectangle x:Name="PipeTop" Width="80" Height="263" Fill="Green" Canvas.Left="400" HorizontalAlignment="Center" VerticalAlignment="Top"/>
-            <Rectangle x:Name="PipeBottom" Width="80" Height="300" Fill="Green" Canvas.Left="400" Canvas.Top="350"/>
+            <Rectangle x:Name="PipeBottom" Width="80" Height="300" Fill="Green" Canvas.Left="400" Canvas.Top="350" RenderTransformOrigin="0.5,0"/>
         </Canvas>
     </Grid>
 </Window>

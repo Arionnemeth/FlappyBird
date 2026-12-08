@@ -9,9 +9,17 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <None Remove="Images\adolf_bacsi.png" />
+    <None Remove="Images\alsomagyar.png" />
     <None Remove="Images\alsotorony.png" />
+    <None Remove="Images\also_berlin.png" />
+    <None Remove="Images\berlin.png" />
     <None Remove="Images\bird.png" />
+    <None Remove="Images\budapest.png" />
+    <None Remove="Images\coin.png" />
+    <None Remove="Images\felsomagyar.png" />
     <None Remove="Images\felsotorony.png" />
+    <None Remove="Images\felso_berlin.png" />
     <None Remove="Images\Netanjahu.png" />
     <None Remove="Images\Orban.png" />
     <None Remove="Images\sunny.png" />
@@ -19,9 +27,17 @@
   </ItemGroup>
 
   <ItemGroup>
+    <Resource Include="Images\adolf_bacsi.png" />
+    <Resource Include="Images\alsomagyar.png" />
     <Resource Include="Images\alsotorony.png" />
+    <Resource Include="Images\also_berlin.png" />
+    <Resource Include="Images\berlin.png" />
     <Resource Include="Images\bird.png" />
+    <Resource Include="Images\budapest.png" />
+    <Resource Include="Images\coin.png" />
+    <Resource Include="Images\felsomagyar.png" />
     <Resource Include="Images\felsotorony.png" />
+    <Resource Include="Images\felso_berlin.png" />
     <Resource Include="Images\Netanjahu.png" />
     <Resource Include="Images\Orban.png" />
     <Resource Include="Images\telaviv.png" />
