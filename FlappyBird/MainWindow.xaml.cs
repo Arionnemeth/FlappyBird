@@ -342,7 +342,7 @@ namespace FlappyBird
                 {
                     ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\coin.png"
+                                @"pack://application:,,,/Images/coin.png"
                             )
                         )
                 };
@@ -465,7 +465,7 @@ namespace FlappyBird
 
                     Bird.Source = new BitmapImage(
                        new Uri(
-                           @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\adolf_bacsi.png"
+                           @"pack://application:,,,/Images/adolf_bacsi.png"
                        )
                    );
 
@@ -478,7 +478,7 @@ namespace FlappyBird
                     {
                         ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\berlin.png"
+                                @"pack://application:,,,/Images/berlin.png"
                             )
                         ),
                         Stretch = Stretch.Fill
@@ -488,7 +488,7 @@ namespace FlappyBird
                     {
                         ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\felso_berlin.png"
+                                @"pack://application:,,,/Images/felso_berlin.png"
                             )
                         ),
 
@@ -505,7 +505,7 @@ namespace FlappyBird
                     {
                         ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\also_berlin.png"
+                                @"pack://application:,,,/Images/also_berlin.png"
                             )
                         ),
 
@@ -528,7 +528,7 @@ namespace FlappyBird
 
                     Bird.Source = new BitmapImage(
                         new Uri(
-                            @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\Netanjahu.png"
+                            @"pack://application:,,,/Images/Netanjahu.png"
                         )
                     );
 
@@ -541,7 +541,7 @@ namespace FlappyBird
                     {
                         ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\telaviv.png"
+                                @"pack://application:,,,/Images/telaviv.png"
                             )
                         ),
                         Stretch = Stretch.Fill
@@ -551,7 +551,7 @@ namespace FlappyBird
                     {
                         ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\felsotorony.png"
+                                @"pack://application:,,,/Images/felsotorony.png"
                             )
                         ),
 
@@ -568,7 +568,7 @@ namespace FlappyBird
                     {
                         ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\alsotorony.png"
+                                @"pack://application:,,,/Images/alsotorony.png"
                             )
                         ),
 
@@ -589,7 +589,7 @@ namespace FlappyBird
 
                     Bird.Source = new BitmapImage(
                         new Uri(
-                            @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\Orban.png"
+                            @"pack://application:,,,/Images/Orban.png"
                         )
                     );
                     Bird.Width = 45;
@@ -601,7 +601,7 @@ namespace FlappyBird
                     {
                         ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\budapest.png"
+                                @"pack://application:,,,/Images/budapest.png"
                             )
                         ),
                         Stretch = Stretch.Fill
@@ -611,7 +611,7 @@ namespace FlappyBird
                     {
                         ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\felsomagyar.png"
+                                @"pack://application:,,,/Images/felsomagyar.png"
                             )
                         ),
 
@@ -628,7 +628,7 @@ namespace FlappyBird
                     {
                         ImageSource = new BitmapImage(
                             new Uri(
-                                @"C:\Users\Arion\source\repos\FlappyBird\FlappyBird\Images\alsomagyar.png"
+                                @"pack://application:,,,/Images/alsomagyar.png"
                             )
                         ),
 
